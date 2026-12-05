@@ -32,7 +32,7 @@
       companyName: "DefaultCompany",
       productName: "YanbaruQuest",
       productVersion: "202612051549",
-      devicePixelRatio: 1,
+      devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2), // 2026-12-05: スマホで文字がつぶれるので、画面の細かさ（最大2倍）で描く
     };
     var script = document.createElement("script");
     script.src = buildUrl + "/Web.loader.js?v=202612051549";
