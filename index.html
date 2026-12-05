@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <title>YanbaruQuest</title>
+  <title>爆走！やんばるくいな</title>
   <style>
     html, body { margin: 0; height: 100%; background: #101a14; overflow: hidden; touch-action: none; }
     #wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
@@ -19,23 +19,23 @@
   <div id="wrap">
     <div id="unity-container">
       <canvas id="unity-canvas" tabindex="-1"></canvas>
-      <div id="loading"><div>歩いて隠れて！ヤンバルクイナ！！</div><div id="bar"><div id="fill"></div></div><div id="note">読み込み中…（はじめは少し時間がかかります）<br>縦向きでお楽しみください</div></div>
+      <div id="loading"><div>爆走！やんばるくいな</div><div id="bar"><div id="fill"></div></div><div id="note">読み込み中…（はじめは少し時間がかかります）<br>縦向きでお楽しみください</div></div>
     </div>
   </div>
   <script>
     var buildUrl = "Build";
     var config = {
-      dataUrl: buildUrl + "/Web.data?v=202612051519",
-      frameworkUrl: buildUrl + "/Web.framework.js?v=202612051519",
-      codeUrl: buildUrl + "/Web.wasm?v=202612051519",
+      dataUrl: buildUrl + "/Web.data?v=202612051549",
+      frameworkUrl: buildUrl + "/Web.framework.js?v=202612051549",
+      codeUrl: buildUrl + "/Web.wasm?v=202612051549",
       streamingAssetsUrl: "StreamingAssets",
       companyName: "DefaultCompany",
       productName: "YanbaruQuest",
-      productVersion: "202612051519",
+      productVersion: "202612051549",
       devicePixelRatio: 1,
     };
     var script = document.createElement("script");
-    script.src = buildUrl + "/Web.loader.js?v=202612051519";
+    script.src = buildUrl + "/Web.loader.js?v=202612051549";
     script.onload = function () {
       createUnityInstance(document.querySelector("#unity-canvas"), config, function (p) {
         document.getElementById("fill").style.width = (p * 100) + "%";
