@@ -25,17 +25,17 @@
   <script>
     var buildUrl = "Build";
     var config = {
-      dataUrl: buildUrl + "/Web.data?v=202612051451",
-      frameworkUrl: buildUrl + "/Web.framework.js?v=202612051451",
-      codeUrl: buildUrl + "/Web.wasm?v=202612051451",
+      dataUrl: buildUrl + "/Web.data?v=202612051519",
+      frameworkUrl: buildUrl + "/Web.framework.js?v=202612051519",
+      codeUrl: buildUrl + "/Web.wasm?v=202612051519",
       streamingAssetsUrl: "StreamingAssets",
       companyName: "DefaultCompany",
       productName: "YanbaruQuest",
-      productVersion: "202612051451",
+      productVersion: "202612051519",
       devicePixelRatio: 1,
     };
     var script = document.createElement("script");
-    script.src = buildUrl + "/Web.loader.js?v=202612051451";
+    script.src = buildUrl + "/Web.loader.js?v=202612051519";
     script.onload = function () {
       createUnityInstance(document.querySelector("#unity-canvas"), config, function (p) {
         document.getElementById("fill").style.width = (p * 100) + "%";
