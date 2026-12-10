@@ -25,18 +25,18 @@
   <script>
     var buildUrl = "Build";
     var config = {
-      dataUrl: buildUrl + "/Web.data?v=202612110245",
-      frameworkUrl: buildUrl + "/Web.framework.js?v=202612110245",
-      codeUrl: buildUrl + "/Web.wasm?v=202612110245",
+      dataUrl: buildUrl + "/Web.data?v=202612110313",
+      frameworkUrl: buildUrl + "/Web.framework.js?v=202612110313",
+      codeUrl: buildUrl + "/Web.wasm?v=202612110313",
       streamingAssetsUrl: "StreamingAssets",
       companyName: "DefaultCompany",
       productName: "YanbaruQuest",
-      productVersion: "202612110245",
+      productVersion: "202612110313",
       autoSyncPersistentDataPath: true, // 2026-12-08: セーブをブラウザの保存領域（IndexedDB）へ自動で書き込む。無いと再読み込みで消える
       devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2), // 2026-12-05: スマホで文字がつぶれるので、画面の細かさ（最大2倍）で描く
     };
     var script = document.createElement("script");
-    script.src = buildUrl + "/Web.loader.js?v=202612110245";
+    script.src = buildUrl + "/Web.loader.js?v=202612110313";
     script.onload = function () {
       createUnityInstance(document.querySelector("#unity-canvas"), config, function (p) {
         document.getElementById("fill").style.width = (p * 100) + "%";
